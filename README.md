@@ -1,4 +1,4 @@
-# Basic-Ultrasonic-Sensor-Testing-Project
+p# Basic-Ultrasonic-Sensor-Testing-Project
 const int trigPin = 5;
 const int echoPin = 18;
 
@@ -9,7 +9,7 @@ void setup() {
   Serial.begin(115200);
   pinMode(trigPin, OUTPUT);
   pinMode(echoPin, INPUT);
-  digitalWrite(trigPin, LOW);
+  digitalWrite(trigPin, LOW
 }
 
 void loop() {
